@@ -1,0 +1,8 @@
+{
+  "name": "halalcheck-site",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Bilingual ingredient screening website with barcode lookup and photo OCR",
+  "scripts": { "start": "node server.js" },
+  "engines": { "node": ">=18" }
+}
